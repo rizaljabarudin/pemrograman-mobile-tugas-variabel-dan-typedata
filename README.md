@@ -1,0 +1,6 @@
+Nama : Rizal Jabarudin
+NPM : 07352311187
+Kelas : 5IF3
+
+
+Program di atas merupakan aplikasi berbasis **Dart console** yang digunakan untuk menghitung gaji karyawan secara otomatis. Program diawali dengan mengimpor perpustakaan `dart:io` agar bisa menggunakan fungsi **input/output** dari terminal. Pertama, program meminta **nama karyawan** yang disimpan dalam variabel bertipe `String`. Lalu pengguna diminta mengisi **jumlah jam kerja** dalam seminggu (`int`), **upah per jam** (`double`), serta **status karyawan** apakah `true` (tetap) atau `false` (kontrak) yang diubah menjadi nilai `bool`. Setelah semua data dimasukkan, program melakukan perhitungan: gaji kotor dihitung dengan mengalikan jam kerja dengan upah per jam. Kemudian, program menentukan **pajak** berdasarkan status karyawan, yakni 10% dari gaji kotor jika karyawan tetap, atau 5% jika kontrak. Nilai pajak tersebut dikurangi dari gaji kotor untuk mendapatkan **gaji bersih**. Terakhir, program menampilkan hasil berupa data lengkap karyawan (nama, jam kerja, upah per jam, status) serta rincian perhitungan (gaji kotor, pajak, dan gaji bersih) dengan format yang rapi sehingga mudah dipahami oleh pengguna.
